@@ -1,0 +1,8 @@
+* This is the progress timeline
+
+
+August 10th ● responsive mobile view completed(partially)
+            
+August 09th ● responsive flow started
+            
+August 08th ● router flow completed
